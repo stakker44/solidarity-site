@@ -362,6 +362,7 @@ table.tbl{width:100%;border-collapse:collapse;background:#fff;min-width:520px}
   .pg-hist .docs .wrap{display:block}
   .pg-hist .docs .photo-frame{margin-top:1.6rem}
 }
+.legal-sign{margin-top:2.6rem;padding:1.2rem 1.5rem;background:var(--cream);border:1px solid var(--line);border-radius:8px;font-family:var(--serif);font-weight:600;color:var(--navy-deep);line-height:1.75}
 </style>
 </head>
 <body>
@@ -1410,18 +1411,92 @@ function contactView(){
   + '</div></section>';
 }
 
+/* ---------------------- LEGAL PAGES ---------------------- */
+function legalSign(){
+  return '<div class="legal-sign">Solidarity Lodge No. 1457 A.F. &amp; A.M.<br>Houston, Texas<br>Under the Jurisdiction of the<br>Most Worshipful Grand Lodge of Texas<br>Ancient Free &amp; Accepted Masons</div>';
+}
+function legalView(script, title, inner){
+  return pageHero(script, title, "")
+  + '<section class="section"><div class="wrap">' + crumbs(title)
+  + '<div class="prose">' + inner + legalSign() + '</div>'
+  + '</div></section>';
+}
+function privacyView(){
+  return legalView("Privacy Policy", "Privacy Policy",
+    '<p>Solidarity Lodge No. 1457 A.F. &amp; A.M. respects the privacy of visitors to our website. This Privacy Policy explains how we collect, use, and protect any information that you provide when using our website.</p>'
+    + '<p>By using this website, you agree to the practices described in this policy.</p>'
+    + '<h2>Information We Collect</h2>'
+    + '<p>We may collect limited personal information that you voluntarily provide through forms on this website, such as:</p>'
+    + '<ul><li>Name</li><li>Email address</li><li>Phone number</li><li>General inquiry or message content</li></ul>'
+    + '<p>This information is collected only when you choose to contact us or submit an inquiry through the website.</p>'
+    + '<h2>How We Use Your Information</h2>'
+    + '<p>Any information you provide may be used to:</p>'
+    + '<ul><li>Respond to your inquiries</li><li>Provide information about Freemasonry or Solidarity Lodge</li><li>Communicate about lodge events or membership inquiries</li><li>Improve communication with prospective members or community partners</li></ul>'
+    + '<p>We will not sell, rent, or distribute your personal information to third parties.</p>'
+    + '<h2>Information Security</h2>'
+    + '<p>Solidarity Lodge takes reasonable steps to protect the information you provide through this website. While no method of transmission over the internet can be guaranteed completely secure, we strive to protect your personal information from unauthorized access or disclosure.</p>'
+    + '<h2>Cookies and Website Analytics</h2>'
+    + '<p>This website may use basic cookies or analytics tools to help improve website functionality and understand how visitors interact with the site. These tools do not collect personally identifiable information unless it is voluntarily provided.</p>'
+    + '<h2>External Links</h2>'
+    + '<p>Our website may contain links to external websites. Solidarity Lodge No. 1457 is not responsible for the privacy practices or content of those external sites. Visitors are encouraged to review the privacy policies of any external websites they visit.</p>'
+    + '<h2>Changes to This Policy</h2>'
+    + '<p>Solidarity Lodge No. 1457 may update this Privacy Policy from time to time. Any updates will be posted on this page with the revised date.</p>'
+    + '<h2>Contact Us</h2>'
+    + '<p>If you have any questions regarding this Privacy Policy or how your information is handled, please contact us through the website or through the lodge\u2019s official contact email.</p>');
+}
+function termsView(){
+  return legalView("Terms of Use", "Terms of Use",
+    '<p>Welcome to the website of Solidarity Lodge No. 1457 A.F. &amp; A.M., operating under the jurisdiction of the Grand Lodge of Texas, Ancient Free &amp; Accepted Masons. By accessing or using this website, you agree to the following Terms of Use.</p>'
+    + '<p>If you do not agree with these terms, please refrain from using this website.</p>'
+    + '<h2>Use of Website Content</h2>'
+    + '<p>All content on this website\u2014including text, images, logos, and documents\u2014is provided for informational and educational purposes related to the activities of Solidarity Lodge No. 1457 and Freemasonry.</p>'
+    + '<p>Content may not be copied, reproduced, distributed, or modified for commercial purposes without permission from the lodge.</p>'
+    + '<p>You may view, download, or print materials from the website for personal and non-commercial use.</p>'
+    + '<h2>Accuracy of Information</h2>'
+    + '<p>While we strive to ensure that all information presented on this website is accurate and current, Solidarity Lodge No. 1457 makes no guarantees regarding the completeness, accuracy, or timeliness of the information provided.</p>'
+    + '<p>Information about lodge events, meetings, or programs may change without notice.</p>'
+    + '<h2>Acceptable Use</h2>'
+    + '<p>Visitors to this website agree not to:</p>'
+    + '<ul><li>Use the website for unlawful purposes</li><li>Attempt to gain unauthorized access to website systems</li><li>Interfere with the functionality or security of the website</li><li>Submit false or misleading information through forms or inquiries</li></ul>'
+    + '<p>Any misuse of this website may result in restricted access.</p>'
+    + '<h2>External Links</h2>'
+    + '<p>This website may contain links to third-party websites for informational purposes. Solidarity Lodge No. 1457 does not control or endorse the content of external websites and is not responsible for their content, privacy practices, or accuracy.</p>'
+    + '<h2>Changes to These Terms</h2>'
+    + '<p>Solidarity Lodge No. 1457 reserves the right to update or modify these Terms of Use at any time. Updates will be reflected on this page.</p>'
+    + '<h2>Contact</h2>'
+    + '<p>Questions regarding these Terms of Use may be directed to the lodge through the contact information provided on this website.</p>');
+}
+function disclaimerView(){
+  return legalView("Website Disclaimer", "Website Disclaimer",
+    '<p>The information provided on this website is intended for general informational purposes only regarding the activities and programs of Solidarity Lodge No. 1457 and Freemasonry.</p>'
+    + '<h2>No Professional Advice</h2>'
+    + '<p>The information on this website should not be interpreted as legal, financial, or professional advice. Visitors should seek appropriate professional guidance for specific questions related to legal, financial, or personal matters.</p>'
+    + '<h2>Membership Information</h2>'
+    + '<p>Information provided on this website regarding Freemasonry and lodge membership is intended to provide general guidance to those interested in learning more about the fraternity.</p>'
+    + '<p>Membership in a Masonic lodge is governed by the laws and regulations of the Grand Lodge of Texas and the bylaws of the lodge. Submission of an inquiry through this website does not constitute an application for membership and does not guarantee acceptance into the fraternity.</p>'
+    + '<h2>Educational and Historical Content</h2>'
+    + '<p>Some content on this website may include historical or educational information about Freemasonry. Such content is intended to provide general knowledge and does not represent official interpretations of Masonic law or doctrine beyond the jurisdiction of the Grand Lodge of Texas.</p>'
+    + '<h2>Limitation of Liability</h2>'
+    + '<p>Solidarity Lodge No. 1457 makes reasonable efforts to ensure the accuracy of information on this website but assumes no responsibility for errors, omissions, or outdated information.</p>'
+    + '<p>The lodge shall not be held liable for any damages arising from the use of this website or reliance on the information provided.</p>'
+    + '<h2>Updates</h2>'
+    + '<p>This disclaimer may be updated periodically as the website evolves or new services are added.</p>');
+}
+
 /* ---------------------- SHELL: HEADER / FOOTER ---------------------- */
 const TITLES = { home:"Home", "who-we-are":"Who We Are", freemasonry:"Freemasonry & Texas Masonry",
   "becoming-a-mason":"Becoming a Mason", join:"Join the Fraternity", officers:"Officers",
   "charter-members":"Charter Members", "past-masters":"Past Masters", "golden-trowel":"Golden Trowel Recipients",
   dues:"Dues", events:"Events", calendar:"Lodge Calendar", charities:"Charities & Community Service",
   scholarships:"Scholarships", ladies:"Ladies of Solidarity", golf:"Golf Tournament", trestleboard:"The Trestleboard",
-  payment:"Payment & Giving", contact:"Contact Us" };
+  payment:"Payment & Giving", contact:"Contact Us",
+  "privacy-policy":"Privacy Policy", "terms-of-use":"Terms of Use", "website-disclaimer":"Website Disclaimer" };
 const VIEW_MAP = { home:homeView, "who-we-are":whoView, freemasonry:masonryView, "becoming-a-mason":becomingView,
   join:joinView, officers:officersView, "charter-members":charterView, "past-masters":pastMastersView,
   "golden-trowel":trowelView, dues:duesView, events:eventsView,
   calendar:calendarView, charities:charitiesView, scholarships:scholarshipsView, ladies:ladiesView, golf:golfView,
-  trestleboard:trestleboardView, payment:paymentView, contact:contactView };
+  trestleboard:trestleboardView, payment:paymentView, contact:contactView,
+  "privacy-policy":privacyView, "terms-of-use":termsView, "website-disclaimer":disclaimerView };
 
 function headerHTML(route){
   const navItems = NAV.map(function(item){
@@ -1472,9 +1547,9 @@ function footerHTML(){
       + '<div><h4>Support</h4><ul>' + moreLinks + '</ul></div>'
     + '</div>'
     + '<div class="f-bottom">' + esc(LODGE.copyright) + ' &nbsp;\u2022&nbsp; ' + esc(LODGE.nonprofit) + '<br>'
-      + '<a href="https://www.solidarity1457.org/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a> \u00b7 '
-      + '<a href="https://www.solidarity1457.org/terms-of-use" target="_blank" rel="noopener">Terms of Use</a> \u00b7 '
-      + '<a href="https://www.solidarity1457.org/website-disclaimer" target="_blank" rel="noopener">Website Disclaimer</a>'
+      + '<a href="#/privacy-policy">Privacy Policy</a> \u00b7 '
+      + '<a href="#/terms-of-use">Terms of Use</a> \u00b7 '
+      + '<a href="#/website-disclaimer">Website Disclaimer</a>'
     + '</div>'
   + '</div></footer>';
 }
